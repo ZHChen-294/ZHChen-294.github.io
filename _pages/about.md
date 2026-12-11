@@ -34,6 +34,11 @@ Services
 Recent News
 ======
 <ul>
+  <li><b>2026.12.10:</b> Our paper "<b>Edge-centric connectome patterns of clinical heterogeneity in major depressive disorder: Associations with transcriptomic and neurotransmitter profiles</b>" was accepted by <i><b>BMC Medicine</b></i>.
+    <img alt="JCR Q1"  src="https://img.shields.io/badge/JCR-Q1-red" />
+    <img alt="CAS Q1" src="https://img.shields.io/badge/CAS-Q1-red" />
+    <img alt="JIF .7" src="https://img.shields.io/badge/JIF-8.7-brightgreen" /></li>
+  
   <li><b>2026.11.25:</b> Our paper "<b>Transcriptomic and neurotransmitter signatures of edge-centric brain entropy linked to anhedonia heterogeneity and suicidal ideation in depression</b>" was accepted by <i><b>Translational Psychiatry</b></i>.
     <img alt="JCR Q1"  src="https://img.shields.io/badge/JCR-Q1-red" />
     <img alt="CAS Q2" src="https://img.shields.io/badge/CAS-Q2-brightgreen" />
